@@ -1,0 +1,4 @@
+numeroReservation|dateReservation|statut|nomPassager|passeport|numeroVol
+1|2025-05-10|CONFIRMEE|Alice Dubois|FR123456|AF1234
+2|2025-05-12|ANNULEE|Bob Wilson|US789012|AF1234
+3|2025-05-15|CONFIRMEE|Alice Dubois|FR123456|AF5678
